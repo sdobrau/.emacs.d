@@ -31,7 +31,6 @@
        (koek-mtn/next-word (- arg)))
 
 ;;; from zk-phi: smart next-prev-line
-;; TODO: don't go to end of line on blank line
 ;;;###autoload
 (defun zk-phi-next-line (n)
        (interactive "p")

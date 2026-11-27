@@ -231,8 +231,6 @@ This is more detailed but adds overhead. Use it only when profiling.")
 
 ;;; session-wide vars
 
-(defvar my-font "Roboto Mono 9")
-
 (set-face-attribute 'variable-pitch nil :weight 'normal)
 
 ;;; pinentry emacs
@@ -257,8 +255,7 @@ This is more detailed but adds overhead. Use it only when profiling.")
 (setq-default
  initial-frame-alist
  `
- ((font . ,my-font)
-  (vertical-scroll-bars . nil)
+ ((vertical-scroll-bars . nil)
   (menu-bar-lines . 0)
   (tool-bar-lines . 0)
   (fullscreen . maximized)
@@ -267,8 +264,7 @@ This is more detailed but adds overhead. Use it only when profiling.")
   (name . "Emacs"))
  default-frame-alist
  `
- ((font . ,my-font)
-  (vertical-scroll-bars . nil)
+ ((vertical-scroll-bars . nil)
   (height . 300)
   (width . 300)
   (menu-bar-lines . 0)
@@ -279,8 +275,7 @@ This is more detailed but adds overhead. Use it only when profiling.")
 
 (modify-all-frames-parameters
  `
- ((font . ,my-font)
-  (height . 100)
+ ((height . 100)
   (width . 100)
   (vertical-scroll-bars . nil)
   (menu-bar-lines . 0)
