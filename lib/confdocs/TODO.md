@@ -1,0 +1,1 @@
+- [ ] generalize: currently parser is specific, generalize for man pages atleast

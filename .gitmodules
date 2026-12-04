@@ -1,3 +1,15 @@
 [submodule "lib/emacs-anki"]
 	path = lib/emacs-anki
 	url = https://github.com/sdobrau/emacs-anki
+[submodule "lib/emacs-mpd"]
+	path = lib/emacs-mpd
+	url = git@github.com:sdobrau/emacs-mpd.git
+[submodule "lib/jmdict-browse"]
+	path = lib/jmdict-browse
+	url = git@github.com:sdobrau/jmdict-browse.git
+[submodule "lib/agent-shell-terminal"]
+	path = lib/agent-shell-terminal
+	url = git@github.com:sdobrau/agent-shell-terminal.git
+[submodule "lib/terminal-capf"]
+	path = lib/terminal-capf
+	url = git@github.com:sdobrau/terminal-capf.git
